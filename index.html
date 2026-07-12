@@ -1,0 +1,1682 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adhul Jeejo | Software Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#08111f;
+
+color:white;
+
+overflow-x:hidden;
+
+}
+
+/* Scroll Bar */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#00bfff;
+
+border-radius:20px;
+
+}
+
+/* Header */
+
+header{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+padding:18px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(8,17,31,.92);
+
+backdrop-filter:blur(15px);
+
+z-index:1000;
+
+}
+
+.logo{
+
+font-size:30px;
+
+font-weight:700;
+
+color:#00bfff;
+
+}
+
+nav a{
+
+color:white;
+
+text-decoration:none;
+
+margin-left:30px;
+
+font-weight:500;
+
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#00bfff;
+
+}
+
+/* Hero */
+
+.hero{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:120px 8% 60px;
+
+gap:40px;
+
+}
+
+.left{
+
+flex:1;
+
+}
+
+.left h3{
+
+font-size:24px;
+
+color:#00bfff;
+
+}
+
+.left h1{
+
+font-size:65px;
+
+margin:10px 0;
+
+}
+
+.left span{
+
+color:#00bfff;
+
+}
+
+.left p{
+
+margin:25px 0;
+
+font-size:18px;
+
+line-height:1.8;
+
+color:#d4d4d4;
+
+}
+
+.btn{
+
+display:inline-block;
+
+padding:14px 35px;
+
+background:#00bfff;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:30px;
+
+margin-right:15px;
+
+transition:.4s;
+
+font-weight:600;
+
+}
+
+.btn:hover{
+
+background:#0095cc;
+
+transform:translateY(-4px);
+
+}
+
+.social{
+
+margin-top:35px;
+
+}
+
+.social a{
+
+width:50px;
+
+height:50px;
+
+display:inline-flex;
+
+justify-content:center;
+
+align-items:center;
+
+border:2px solid #00bfff;
+
+border-radius:50%;
+
+margin-right:15px;
+
+text-decoration:none;
+
+color:#00bfff;
+
+font-size:22px;
+
+transition:.4s;
+
+}
+
+.social a:hover{
+
+background:#00bfff;
+
+color:white;
+
+transform:rotate(360deg);
+
+}
+
+.right{
+
+flex:1;
+
+text-align:center;
+
+}
+
+.right img{
+
+width:350px;
+
+height:350px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:8px solid #00bfff;
+
+box-shadow:0 0 40px #00bfff;
+
+animation:float 4s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-20px);
+
+}
+
+}
+
+/* Section */
+
+section{
+
+padding:90px 8%;
+
+}
+
+.title{
+
+text-align:center;
+
+font-size:40px;
+
+margin-bottom:50px;
+
+color:#00bfff;
+
+}
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+gap:30px;
+
+}
+
+.card{
+
+background:#111c2e;
+
+padding:30px;
+
+border-radius:18px;
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 25px rgba(0,191,255,.4);
+
+}
+
+@media(max-width:900px){
+
+.hero{
+
+flex-direction:column-reverse;
+
+text-align:center;
+
+}
+
+.left h1{
+
+font-size:48px;
+
+}
+
+nav{
+
+display:none;
+
+}
+
+.right img{
+
+width:250px;
+
+height:250px;
+
+}
+
+}
+.skill{
+
+width:100%;
+
+height:12px;
+
+background:#23304a;
+
+border-radius:20px;
+
+overflow:hidden;
+
+}
+
+.bar{
+
+height:100%;
+
+background:linear-gradient(90deg,#00bfff,#0077ff);
+
+border-radius:20px;
+
+text-align:right;
+
+padding-right:8px;
+
+font-size:10px;
+
+line-height:12px;
+
+font-weight:bold;
+
+color:white;
+
+}
+
+.html{width:95%;}
+
+.css{width:90%;}
+
+.js{width:85%;}
+
+.angular{width:80%;}
+
+.csharp{width:85%;}
+
+.asp{width:85%;}
+
+.php{width:90%;}
+
+.sql{width:88%;}
+
+#skills ul{
+
+padding-left:20px;
+
+line-height:2;
+
+}
+
+#experience .card{
+
+text-align:center;
+
+}
+
+#experience h4{
+
+color:#00bfff;
+
+margin:10px 0;
+
+}
+.tech{
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:10px;
+
+margin:15px 0;
+
+}
+
+.tech span{
+
+background:#00bfff;
+
+padding:8px 14px;
+
+border-radius:20px;
+
+font-size:14px;
+
+font-weight:500;
+
+color:white;
+
+}
+
+#projects ul{
+
+padding-left:20px;
+
+line-height:1.8;
+
+}
+
+#projects h4{
+
+color:#00bfff;
+
+margin-top:10px;
+
+}
+
+#projects .card{
+
+transition:.4s;
+
+}
+
+#projects .card:hover{
+
+transform:translateY(-12px);
+
+box-shadow:0 15px 35px rgba(0,191,255,.35);
+
+}
+
+#internship .card,
+
+#certificates .card{
+
+text-align:center;
+
+}
+footer{
+
+background:#0b1424;
+
+padding:50px;
+
+text-align:center;
+
+margin-top:60px;
+
+}
+
+footer h2{
+
+color:#00bfff;
+
+}
+
+footer p{
+
+color:#cccccc;
+
+}
+
+#contact a{
+
+color:#00bfff;
+
+text-decoration:none;
+
+}
+
+#contact a:hover{
+
+text-decoration:underline;
+
+}
+
+#topBtn{
+
+display:none;
+
+position:fixed;
+
+bottom:25px;
+
+right:25px;
+
+background:#00bfff;
+
+color:white;
+
+border:none;
+
+width:55px;
+
+height:55px;
+
+border-radius:50%;
+
+cursor:pointer;
+
+font-size:20px;
+
+transition:.3s;
+
+}
+
+#topBtn:hover{
+
+background:#008ecc;
+
+transform:scale(1.1);
+
+}
+
+#education .card,
+
+#contact .card{
+
+text-align:center;
+
+}
+
+#education h4{
+
+color:#00bfff;
+
+margin:10px 0;
+
+}
+.input-box{
+margin-bottom:20px;
+}
+
+.input-box input,
+.input-box textarea{
+width:100%;
+padding:15px;
+background:#16243a;
+border:2px solid #00bfff;
+border-radius:10px;
+color:white;
+font-size:16px;
+outline:none;
+transition:.3s;
+}
+
+.input-box input:focus,
+.input-box textarea:focus{
+border-color:#ffffff;
+box-shadow:0 0 10px #00bfff;
+}
+
+.input-box textarea{
+resize:none;
+}
+
+#contact .card{
+padding:30px;
+}
+
+#contact p{
+margin-bottom:12px;
+}
+
+#contact a{
+color:#00bfff;
+text-decoration:none;
+}
+
+#contact a:hover{
+text-decoration:underline;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Adhul Jeejo</div>
+
+<nav>
+
+<a href="#about">About</a>
+
+<a href="#skills">Skills</a>
+
+<a href="#projects">Projects</a>
+
+<a href="#internship">Internship</a>
+
+<a href="#certificates">Certificates</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="left">
+
+<h3>Hello, I'm</h3>
+
+<h1>Adhul <span>Jeejo</span></h1>
+
+<h2 id="typing"></h2>
+
+<p>
+
+Final-year Integrated MCA student passionate about building modern web applications using ASP.NET, C#, PHP, SQL, Angular, HTML, CSS and JavaScript.
+
+</p>
+
+<a href="#projects" class="btn">
+
+View Projects
+
+</a>
+
+
+
+<div class="social">
+
+<a href="https://github.com/adhuljeejo" target="_blank">
+
+<i class="fab fa-github"></i>
+
+</a>
+
+<a href="https://www.linkedin.com/in/adhul-jeejo/" target="_blank">
+
+<i class="fab fa-linkedin"></i>
+
+</a>
+
+<a href="mailto:adhuljeejo873@gmail.com">
+
+<i class="fas fa-envelope"></i>
+
+</a>
+
+<a href="tel:+919744418190">
+
+<i class="fas fa-phone"></i>
+
+</a>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<img src="adhul portofile.jpeg" alt="Adhul Jeejo">
+
+</div>
+
+</section>
+
+<script>
+
+const words=[
+"Software Developer",
+"Full Stack Developer",
+"Frontend Developer",
+"Backend Developer"
+];
+
+let i=0;
+
+let j=0;
+
+let current="";
+
+let isDeleting=false;
+
+function type(){
+
+current=words[i];
+
+if(!isDeleting){
+
+document.getElementById("typing").innerHTML=current.substring(0,j++);
+
+if(j>current.length){
+
+isDeleting=true;
+
+setTimeout(type,1000);
+
+return;
+
+}
+
+}
+
+else{
+
+document.getElementById("typing").innerHTML=current.substring(0,j--);
+
+if(j==0){
+
+isDeleting=false;
+
+i++;
+
+if(i==words.length){
+
+i=0;
+
+}
+
+}
+
+}
+
+setTimeout(type,isDeleting?60:120);
+
+}
+
+type();
+
+</script>
+<!-- ================= ABOUT ================= -->
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h2><i class="fa-solid fa-user"></i> Who Am I?</h2>
+
+<br>
+
+<p style="line-height:1.9;">
+
+I'm <b>Adhul Jeejo</b>, a passionate Software Developer and Final-year Integrated Master of Computer Applications (IMCA) student.
+
+I enjoy designing modern, responsive, and user-friendly web applications.
+
+My experience includes developing complete web applications using ASP.NET, C#, PHP, SQL, Angular, HTML, CSS and JavaScript.
+
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2><i class="fa-solid fa-bullseye"></i> Career Objective</h2>
+
+<br>
+
+<p style="line-height:1.9;">
+
+Seeking an opportunity as a Software Developer, Full Stack Developer, Front-End Developer or Software Tester where I can contribute my technical skills while continuously learning new technologies.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- ================= SKILLS ================= -->
+
+<section id="skills">
+
+<h2 class="title">Technical Skills</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Frontend Development</h3>
+
+<br>
+
+<p>HTML5</p>
+
+<div class="skill">
+
+<div class="bar html">95%</div>
+
+</div>
+
+<br>
+
+<p>CSS3</p>
+
+<div class="skill">
+
+<div class="bar css">90%</div>
+
+</div>
+
+<br>
+
+<p>JavaScript</p>
+
+<div class="skill">
+
+<div class="bar js">85%</div>
+
+</div>
+
+<br>
+
+<p>Angular</p>
+
+<div class="skill">
+
+<div class="bar angular">80%</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>Backend Development</h3>
+
+<br>
+
+<p>C#</p>
+
+<div class="skill">
+
+<div class="bar csharp">85%</div>
+
+</div>
+
+<br>
+
+<p>ASP.NET</p>
+
+<div class="skill">
+
+<div class="bar asp">85%</div>
+
+</div>
+
+<br>
+
+<p>PHP</p>
+
+<div class="skill">
+
+<div class="bar php">90%</div>
+
+</div>
+
+<br>
+
+<p>MySQL / SQL Server</p>
+
+<div class="skill">
+
+<div class="bar sql">88%</div>
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>Tools</h3>
+
+<br>
+
+<ul>
+
+<li>Visual Studio</li>
+
+<li>Visual Studio Code</li>
+
+<li>Git</li>
+
+<li>GitHub</li>
+
+<li>Bootstrap</li>
+
+<li>WAMP Server</li>
+
+<li>MySQL</li>
+
+<li>SQL Server</li>
+
+</ul>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>Professional Skills</h3>
+
+<br>
+
+<ul>
+
+<li>Problem Solving</li>
+
+<li>Critical Thinking</li>
+
+<li>Communication</li>
+
+<li>Leadership</li>
+
+<li>Team Work</li>
+
+<li>Quick Learning</li>
+
+<li>Time Management</li>
+
+<li>Project Management</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- ================= EXPERIENCE ================= -->
+
+<section id="experience">
+
+<h2 class="title">Experience</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-laptop-code fa-3x" style="color:#00bfff;"></i>
+
+<br><br>
+
+<h2>Front-End Development Intern</h2>
+
+<h4>NeST Digital Academy</h4>
+
+<p>March 2026 - April 2026</p>
+
+<br>
+
+<p>
+
+Completed a hands-on internship in Angular covering Components, Routing, Services, TypeScript and Responsive UI Design.
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-robot fa-3x" style="color:#00bfff;"></i>
+
+<br><br>
+
+<h2>AI Automation Internship</h2>
+
+<h4>IBM SkillsBuild</h4>
+
+<p>June 2026 - Present</p>
+
+<br>
+
+<p>
+
+Learning Artificial Intelligence, Prompt Engineering, Automation, Machine Learning fundamentals and Generative AI.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+<!-- ====================== PROJECTS ====================== -->
+
+<section id="projects">
+
+<h2 class="title">Featured Projects</h2>
+
+<div class="cards">
+
+<!-- Online Job Portal -->
+
+<div class="card">
+
+<i class="fa-solid fa-briefcase fa-3x" style="color:#00bfff;"></i>
+
+<br><br>
+
+<h2>Online Job Portal</h2>
+
+<p>
+
+A complete recruitment web application where companies can post jobs and job seekers can search and apply online with secure role-based authentication.
+
+</p>
+
+<br>
+
+<h4>Technology Stack</h4>
+
+<div class="tech">
+
+<span>ASP.NET</span>
+
+<span>C#</span>
+
+<span>SQL Server</span>
+
+<span>HTML</span>
+
+<span>CSS</span>
+
+<span>JavaScript</span>
+
+</div>
+
+<br>
+
+<h4>Key Features</h4>
+
+<ul>
+
+<li>Role-Based Authentication</li>
+
+<li>Company Dashboard</li>
+
+<li>Job Seeker Dashboard</li>
+
+<li>Job Posting</li>
+
+<li>Application Tracking</li>
+
+<li>Admin Panel</li>
+
+<li>Search & Filter Jobs</li>
+
+<li>Profile Management</li>
+
+</ul>
+
+<br>
+
+<a href="https://github.com/adhuljeejo/Online-Job-portal"
+
+target="_blank"
+
+class="btn">
+
+<i class="fab fa-github"></i>
+
+GitHub Repository
+
+</a>
+
+</div>
+
+
+
+
+
+<!-- Burger Shop -->
+
+<div class="card">
+
+<i class="fa-solid fa-burger fa-3x" style="color:#00bfff;"></i>
+
+<br><br>
+
+<h2>Burger Shop Management System</h2>
+
+<p>
+
+A responsive food ordering application with online ordering, shopping cart, admin dashboard, payment module and delivery tracking.
+
+</p>
+
+<br>
+
+<h4>Technology Stack</h4>
+
+<div class="tech">
+
+<span>PHP</span>
+
+<span>MySQL</span>
+
+<span>HTML</span>
+
+<span>CSS</span>
+
+<span>JavaScript</span>
+
+<span>Bootstrap</span>
+
+</div>
+
+<br>
+
+<h4>Key Features</h4>
+
+<ul>
+
+<li>Customer Login</li>
+
+<li>Shopping Cart</li>
+
+<li>Online Orders</li>
+
+<li>Payment System</li>
+
+<li>Delivery Tracking</li>
+
+<li>Admin Dashboard</li>
+
+<li>Inventory Management</li>
+
+<li>Reports</li>
+
+</ul>
+
+<br>
+
+<a href="https://github.com/adhuljeejo/Burger-shop-management-system"
+
+target="_blank"
+
+class="btn">
+
+<i class="fab fa-github"></i>
+
+GitHub Repository
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- ====================== INTERNSHIP ====================== -->
+
+<section id="internship">
+
+<h2 class="title">Internships</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-laptop-code fa-3x" style="color:#00bfff;"></i>
+
+<br><br>
+
+<h2>Front-End Application Development</h2>
+
+<h4>NeST Digital Academy</h4>
+
+<p>March 2026 – April 2026</p>
+
+<br>
+
+<p>
+
+Completed hands-on training in Angular development including Components, Routing, Services, TypeScript and Bootstrap.
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-robot fa-3x" style="color:#00bfff;"></i>
+
+<br><br>
+
+<h2>AI Automation & Intelligent Solutions</h2>
+
+<h4>IBM SkillsBuild | AICTE</h4>
+
+<p>June 2026 – Present</p>
+
+<br>
+
+<p>
+
+Learning Artificial Intelligence, Prompt Engineering, Automation and Generative AI through the IBM SkillsBuild Academic Internship.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- ====================== CERTIFICATES ====================== -->
+
+<section id="certificates">
+
+<h2 class="title">Certificates</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-certificate fa-3x" style="color:#00bfff;"></i>
+
+<br><br>
+
+<h2>Front-End Application Development using Angular</h2>
+
+<h4>NeST Digital Academy</h4>
+
+<p>Completed : April 2026</p>
+
+<br>
+
+<a href="nest in.pdf" class="btn">
+
+<i class="fa-solid fa-eye"></i>
+
+View Certificate
+
+</a>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-award fa-3x" style="color:#00bfff;"></i>
+
+<br><br>
+
+<h2>AICTE | IBM SkillsBuild AI Automation & Intelligent Solutions Internship</h2>
+
+<h4>BharatCares (CSRBOX Group)</h4>
+
+<p>Completed : June 2026</p>
+
+<br>
+
+<a href="ai autmation.pdf" class="btn">
+
+<i class="fa-solid fa-eye"></i>
+
+View Certificate
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= EDUCATION ================= -->
+
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-graduation-cap fa-3x" style="color:#00bfff;"></i>
+
+<br><br>
+
+<h2>Integrated Master of Computer Applications</h2>
+
+<h4>De Paul Institute of Science and Technology</h4>
+
+<p>2022 - 2027</p>
+
+<p>Expected Graduation: 2027</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-school fa-3x" style="color:#00bfff;"></i>
+
+<br><br>
+
+<h2>Higher Secondary (+2)</h2>
+
+<h4>Mar Kauma H.S.S, Vengoor</h4>
+
+<p>Completed : 2022</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-book fa-3x" style="color:#00bfff;"></i>
+
+<br><br>
+
+<h2>SSLC</h2>
+
+<h4>St. Thomas H.S.S, Malayattoor</h4>
+
+<p>Completed : 2020</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="cards">
+
+<!-- Contact Form -->
+
+<div class="card">
+
+<h2><i class="fa-solid fa-paper-plane"></i> Send Me a Message</h2>
+
+<br>
+
+<form action="https://formsubmit.co/adhuljeejo873@gmail.com" method="POST">
+
+<input type="hidden" name="_captcha" value="false">
+
+<input type="hidden" name="_template" value="table">
+
+<input type="hidden" name="_subject" value="New Portfolio Message">
+
+<div class="input-box">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+</div>
+
+<div class="input-box">
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+</div>
+
+<div class="input-box">
+
+<input type="tel" name="phone" placeholder="Phone Number">
+
+</div>
+
+<div class="input-box">
+
+<input type="text" name="subject" placeholder="Subject" required>
+
+</div>
+
+<div class="input-box">
+
+<textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+
+</div>
+
+<button type="submit" class="btn">
+
+<i class="fa-solid fa-paper-plane"></i>
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+<!-- Contact Information -->
+
+<div class="card">
+
+<h2><i class="fa-solid fa-address-card"></i> Contact Information</h2>
+
+<br>
+
+<p>
+
+<i class="fa-solid fa-envelope"></i>
+
+<a href="mailto:adhuljeejo873@gmail.com">
+
+adhuljeejo873@gmail.com
+
+</a>
+
+</p>
+
+<br>
+
+<p>
+
+<i class="fa-solid fa-phone"></i>
+
+<a href="tel:+919744418190">
+
++91 97444 18190
+
+</a>
+
+</p>
+
+<br>
+
+<p>
+
+<i class="fa-solid fa-location-dot"></i>
+
+Ernakulam, Kerala, India
+
+</p>
+
+<br>
+
+<p>
+
+<i class="fab fa-github"></i>
+
+<a href="https://github.com/adhuljeejo" target="_blank">
+
+github.com/adhuljeejo
+
+</a>
+
+</p>
+
+<br>
+
+<p>
+
+<i class="fab fa-linkedin"></i>
+
+<a href="https://www.linkedin.com/in/adhul-jeejo" target="_blank">
+
+linkedin.com/in/adhul-jeejo
+
+</a>
+
+</p>
+
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<h2>Adhul Jeejo</h2>
+
+<br>
+
+<p>
+
+Software Developer | Full Stack Developer | Front-End Developer
+
+</p>
+
+<br>
+
+<div class="social">
+
+<a href="https://github.com/adhuljeejo" target="_blank">
+
+<i class="fab fa-github"></i>
+
+</a>
+
+<a href="https://www.linkedin.com/in/adhul-jeejo" target="_blank">
+
+<i class="fab fa-linkedin"></i>
+
+</a>
+
+<a href="mailto:adhuljeejo873@gmail.com">
+
+<i class="fa-solid fa-envelope"></i>
+
+</a>
+
+<a href="tel:+919744418190">
+
+<i class="fa-solid fa-phone"></i>
+
+</a>
+
+</div>
+
+<br>
+
+<p>
+
+© 2026 Adhul Jeejo. All Rights Reserved.
+
+</p>
+
+</footer>
+
+
+
+
+
+<button id="topBtn">
+
+<i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+<script>
+
+const topBtn=document.getElementById("topBtn");
+
+window.addEventListener("scroll",()=>{
+
+if(window.scrollY>300){
+
+topBtn.style.display="block";
+
+}else{
+
+topBtn.style.display="none";
+
+}
+
+});
+
+topBtn.onclick=function(){
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+};
+
+</script>
+
+</body>
+
+</html>
